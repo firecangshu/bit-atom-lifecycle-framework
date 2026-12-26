@@ -1,0 +1,64 @@
+{
+  "title": "Bidirectional Adaptive Recursive Active Generation across the Digital and Physical Domains: A Lifecycle Framework of Cross-Domain Generation, Real-World Delivery, and Anticipatory Feedback",
+  "title_zh": "比特—原子双向自适应递归主动生成理论：跨域生成、现实交付与超前反哺的全生命周期框架",
+  "creators": [
+    {
+      "name": "Yang, Bo",
+      "affiliation": "Independent Researcher",
+      "orcid": ""
+    }
+  ],
+  "description": "<p><strong>English.</strong> This is a conceptual-framework paper. Generation capacity in the digital domain has expanded rapidly, yet such capacity does not automatically become acceptable physical delivery. Existing research has separately studied or reported digital twins, design-to-manufacturing integration, domain randomization and real-to-simulation-to-real transfer, continual validation, and active discrimination. Rather than claiming these stages are new, this paper organizes them into a decision process whose steps can each be checked, and specifies what evidence permits reliance on a sandbox, what permits only a test, and what permits delivery. Its main contribution is the organizational relationship among the full-lifecycle activity structure, evidence boundaries, and action criteria. This paper proposes a bit–atom bidirectional adaptive recursive active generation framework. Here “active generation” names the framework’s recursive candidate-generation-and-update stance; it does not claim an established new technical category distinct from active learning, active experimentation, or generative design. It organizes intent specification, digital generation, digital-to-physical translation, physical execution and delivery, observation feedback, cross-layer attribution, recursive regeneration, and anticipatory feedback into an eight-stage recursive activity map, and distinguishes four non-equivalent assessments—adequacy, test admissibility, delivery acceptance, and mutual advancement—together with rules for evidence expiry, downgrade, and reinstatement. Attribution is decomposed into seven candidate root causes (requirement, model, policy, execution, hardware, process, environment) mapped onto updating objects of different nature. The priority empirical proposition (P0) is narrower than the framework: it tests the within-task incremental value of an explicit root-cause representation and routing mechanism over a pre-registered strong policy that optimizes actions from the same raw information without root-cause labels. When the comparison is feasible and the pre-specified resource and risk conditions hold, P0 is supported only if the attainment rate meets the pre-specified non-inferiority criterion and both co-primary outcomes—irrelevant updates and physical rework—achieve pre-specified meaningful improvement; improvement in either outcome alone is insufficient. Completeness is treated as a limit state rather than a premise. A hand-checkable component case is used to illustrate how the rules operate: models that cannot be distinguished within the historical observations given in the case can imply different predictions under a new condition, and the same out-of-limit reading maps to different evidence-gathering and handling paths under different candidate explanations; better prediction does not restore delivery. No physical experiments are reported; the contribution is a set of refutable propositions and a comparison protocol.</p><p><strong>中文（比特—原子双向自适应递归主动生成理论：跨域生成、现实交付与超前反哺的全生命周期框架）</strong> 本文是概念框架研究：生成能力扩张不自动等于合格现实交付。数字孪生、域随机化、虚实迁移、持续验证等已有研究；本文将其组织为可核查决策过程：何种证据允许信赖、仅允许试验或允许交付。框架以可循环的八环节活动地图组织，含四类判据与七类候选根因。主贡献是全周期活动结构、证据边界与行动判据的组织关系；P0是优先检验的局部分支，检验显式根因路由相对同信息预登记强优化对照的任务内增量，须比较可行、满足预设资源与风险条件、达标率非劣且无关更新与返工均达预设改善才支持。完备是极限而非前提，沙盒仅在指定域与容差内成立。构造案例仅在给定历史范围内演示：不可区分的模型可在新工况给出不同预测，同一超限读数在不同解释下进入不同取证与处置路径，预测更准不恢复交付；本文未做实物验证，只给出可反驳命题与比较协议。</p><p>Author: Yang Bo (杨博), Independent Researcher. License: CC-BY-4.0. Bilingual manuscript (Chinese and English).</p><p>Author's prior public records (different topics): DOI 10.5281/zenodo.23449654; DOI 10.5281/zenodo.22065374.</p>",
+  "keywords": [
+    "digital twin",
+    "cross-domain generation",
+    "physical delivery",
+    "cross-layer attribution",
+    "anticipatory feedback",
+    "bidirectional recursion",
+    "root-cause routing",
+    "evidence validity"
+  ],
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "publication_type": "report",
+  "publication_date": "2026-12-26",
+  "language": "eng",
+  "access_right": "open",
+  "notes": "Bilingual (Chinese/English) manuscript. The Chinese master (V6 收尾审修稿) is the source text; the English version is a complete parallel translation, and the English abstract is identical in both files. Includes a constructed decision demonstration (not empirical data), a pre-registration protocol for P0, and a revision record. No physical experiments are reported. Author: Yang Bo (杨博), sole author.",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/firecangshu/bit-atom-lifecycle-framework",
+      "relation": "isSupplementedBy",
+      "resource_type": "software"
+    }
+  ],
+  "communities": [],
+  "subjects": [
+    {
+      "term": "数字孪生",
+      "identifier": "",
+      "scheme": ""
+    },
+    {
+      "term": "跨域生成",
+      "identifier": "",
+      "scheme": ""
+    },
+    {
+      "term": "跨层归因",
+      "identifier": "",
+      "scheme": ""
+    },
+    {
+      "term": "digital twin",
+      "identifier": "",
+      "scheme": ""
+    },
+    {
+      "term": "bidirectional recursion",
+      "identifier": "",
+      "scheme": ""
+    }
+  ]
+}
