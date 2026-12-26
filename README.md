@@ -4,7 +4,7 @@
 
 > Bilingual manuscript (中文 / English) · Preprint (priority claim) · 2026-12-26
 > Author: Yang Bo (杨博) · Independent Researcher · License: CC-BY-4.0
-> **DOI**: `10.5281/zenodo.<TO_BE_MINTED>`（Zenodo 发布后回填） · **Zenodo record**: `https://zenodo.org/records/<TO_BE_MINTED>`
+> **DOI**: `10.5281/zenodo.25654858` · **Zenodo record**: `https://zenodo.org/records/25654858` · **Published**: 2026-12-26 (Zenodo, Report, v1.0)
 > Author's prior public records (different topics): [DOI 10.5281/zenodo.23449654](https://doi.org/10.5281/zenodo.23449654) · [DOI 10.5281/zenodo.22065374](https://doi.org/10.5281/zenodo.22065374)
 
 ---
@@ -66,19 +66,19 @@ This is a **conceptual-framework paper**. Generation capacity in the digital dom
 
 ## How to cite / 引用格式
 
-After Zenodo publication, replace `<TO_BE_MINTED>` with the minted DOI / Zenodo 发布后请把 `<TO_BE_MINTED>` 替换为实际 DOI：
+Citation / 引用格式：
 
 ```
 Yang, B. (2026). Bidirectional Adaptive Recursive Active Generation across the Digital and
 Physical Domains: A Lifecycle Framework of Cross-Domain Generation, Real-World Delivery,
-and Anticipatory Feedback. Preprint, Zenodo. DOI: 10.5281/zenodo.<TO_BE_MINTED>
+and Anticipatory Feedback. Report, Zenodo. DOI: 10.5281/zenodo.25654858
 ```
 
 中文引用格式：
 
 ```
 杨博. 比特—原子双向自适应递归主动生成理论：跨域生成、现实交付与超前反哺的全生命周期框架[EB/OL].
-预印本, 2026-12-26. Zenodo. DOI: 10.5281/zenodo.<TO_BE_MINTED>.
+预印本, 2026-12-26. Zenodo. DOI: 10.5281/zenodo.25654858.
 ```
 
 ## Status / 状态

@@ -3,6 +3,7 @@
 **比特—原子双向自适应递归主动生成理论：跨域生成、现实交付与超前反哺的全生命周期框架**
 
 > Yang Bo (杨博)｜Conceptual framework and methodological research｜Independent Researcher
+> Preprint v1.0 · Zenodo (Report) · DOI: [10.5281/zenodo.25654858](https://doi.org/10.5281/zenodo.25654858) · GitHub: [firecangshu/bit-atom-lifecycle-framework](https://github.com/firecangshu/bit-atom-lifecycle-framework)
 
 ## Abstract
 
